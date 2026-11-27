@@ -1,0 +1,3 @@
+# SPDX--Identifier: Apache-2.0
+
+add_subdirectory_ifdef(CONFIG_LED_SENSOR led_sensor)

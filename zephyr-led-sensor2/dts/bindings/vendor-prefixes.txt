@@ -1,0 +1,2 @@
+# Vendor prefixes used by this module's Devicetree bindings
+custom	Custom out-of-tree drivers (course work)
