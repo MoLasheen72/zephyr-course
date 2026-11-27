@@ -1,0 +1,2 @@
+/* native_sim/native/64 target: reuse the 32-bit native_sim overlay */
+#include "native_sim.overlay"

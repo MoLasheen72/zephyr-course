@@ -1,0 +1,11 @@
+/*
+ * NUCLEO-F401RE: green user LED LD2 is on PA5.
+ */
+
+/ {
+	led_sensor: led-sensor {
+		compatible = "custom,led-sensor";
+		led-gpios = <&gpioa 5 GPIO_ACTIVE_HIGH>;
+		status = "okay";
+	};
+};

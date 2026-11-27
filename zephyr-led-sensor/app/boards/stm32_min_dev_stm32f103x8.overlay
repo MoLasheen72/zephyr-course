@@ -1,0 +1,12 @@
+/*
+ * Blue Pill (stm32_min_dev@blue/stm32f103x8): on-board LED on PC13.
+ * The LED is wired active-low, so GPIO_ACTIVE_LOW makes logical 1 = LED on.
+ */
+
+/ {
+	led_sensor: led-sensor {
+		compatible = "custom,led-sensor";
+		led-gpios = <&gpioc 13 GPIO_ACTIVE_LOW>;
+		status = "okay";
+	};
+};

@@ -1,0 +1,11 @@
+/*
+ * native_sim: wire the LED sensor to pin 1 of the emulated GPIO controller.
+ */
+
+/ {
+	led_sensor: led-sensor {
+		compatible = "custom,led-sensor";
+		led-gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;
+		status = "okay";
+	};
+};

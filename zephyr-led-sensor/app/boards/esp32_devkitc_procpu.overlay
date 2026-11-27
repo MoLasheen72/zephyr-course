@@ -1,0 +1,12 @@
+/*
+ * ESP32-DevKitC: no LED on the board itself, so wire an external LED
+ * (with a resistor) to GPIO2. Many ESP32 dev boards already have a blue LED there.
+ */
+
+/ {
+	led_sensor: led-sensor {
+		compatible = "custom,led-sensor";
+		led-gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		status = "okay";
+	};
+};
