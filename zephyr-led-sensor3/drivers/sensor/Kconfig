@@ -1,0 +1,5 @@
+if SENSOR
+
+rsource "led_sensor/Kconfig"
+
+endif # SENSOR
