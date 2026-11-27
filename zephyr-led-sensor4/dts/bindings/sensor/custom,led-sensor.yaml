@@ -1,0 +1,21 @@
+description: |
+  A simple on-board LED exposed through the Zephyr sensor API.
+  sensor_sample_fetch() turns the LED on, sensor_channel_get() turns it off.
+
+  Example:
+
+    led_sensor: led-sensor {
+        compatible = "custom,led-sensor";
+        led-gpios = <&gpio0 13 GPIO_ACTIVE_HIGH>;
+        status = "okay";
+    };
+
+compatible: "custom,led-sensor"
+
+include: sensor-device.yaml
+
+properties:
+  led-gpios:
+    type: phandle-array
+    required: true
+    description: GPIO pin that drives the LED.
