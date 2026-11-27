@@ -1,6 +1,4 @@
-# Build
 build
 
-# West files
 .west
 deps

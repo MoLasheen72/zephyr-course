@@ -1,0 +1,5 @@
+config OUR_CONFIG
+    bool "Our Driver"
+
+source "Kconfig.zephyr"
+rsource "drivers/our_driver/Kconfig"

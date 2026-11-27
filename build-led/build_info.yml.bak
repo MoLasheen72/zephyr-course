@@ -1,0 +1,5 @@
+west:
+  command: /home/motaha/zephyrproject/.venv/bin/west build -p -b stm32_min_dev@blue
+    zephyr-led-sensor/app -d build-led
+  topdir: /home/motaha
+  version: 1.5.0
