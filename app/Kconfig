@@ -1,36 +1,35 @@
-config LED_SUBSYSTEM
+menuconfig LED_SUBSYSTEM
 	bool "LED Subsystem"
 
 if LED_SUBSYSTEM
 
 choice
 	prompt "LED blink sleep time"
-	default BLINK_TIME_200MS
+	default BLINK_TIME_500MS
 
-config BLINK_TIME_50MS
-	bool "Very Fast (50ms)"
+config BLINK_TIME_250MS
+	bool "Fast (250ms)"
 
-config BLINK_TIME_200MS
-	bool "Fast (200ms)"
+config BLINK_TIME_500MS
+	bool "Medium (500ms)"
 
 config BLINK_TIME_1000MS
-	bool "Medium (1s)"
+	bool "Slow (1s)"
 
 config BLINK_TIME_2000MS
-	bool "Slow (2s)"
+	bool "Very Slow (2s)"
 endchoice
 
 config LED_BLINK_TIME_MS
 	int
-    default 50 if BLINK_TIME_20MS
-	default 200 if BLINK_TIME_200MS
+	default 250 if BLINK_TIME_250MS
+	default 500 if BLINK_TIME_500MS
 	default 1000 if BLINK_TIME_1000MS
 	default 2000 if BLINK_TIME_2000MS
-	default 100
 
 endif
 
-config ADVANCED_LED_SUBSYSTEM
+menuconfig ADVANCED_LED_SUBSYSTEM
 	bool "Advanced LED settings"
 
 if ADVANCED_LED_SUBSYSTEM
@@ -41,8 +40,8 @@ config LED_BRIGHTNESS
 	default 100
 
 config LED_FADE_DURATION
-	int "LED fade duration (0-500ms)"
-	range 0 500
+	int "LED fade duration (0-5000ms)"
+	range 0 5000
 	default 500
 
 menu "EXPERT_SETTINGS"
